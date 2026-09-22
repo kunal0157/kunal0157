@@ -1,7 +1,7 @@
 # Hi, I'm Kunal Dangi 👋
 
 ## 🚀 About Me
-Kunal Dangi is a Software Engineer with 2.5+ years of experience specializing in React.js, Next.js, Node.js, and Full Stack Development. Experienced in building scalable web applications including ERP systems, coaching platforms, and e-commerce solutions.
+Kunal Dangi is a Software Engineer with 3+ years of experience specializing in React.js, Next.js, Node.js, and Full Stack Development. Experienced in building scalable web applications including ERP systems, coaching platforms, and e-commerce solutions.
 
 ## 🛠️ Skills
 - React.js
